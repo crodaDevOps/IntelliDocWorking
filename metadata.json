@@ -1,0 +1,5 @@
+{
+  "name": "Floating Navigation Dock",
+  "description": "A highly customizable, floating navigation dock component with dynamic orientation, gesture controls, and edit mode.",
+  "requestFramePermissions": []
+}
